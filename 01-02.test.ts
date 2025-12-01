@@ -1,10 +1,10 @@
 /**
  * Run:
- * `deno test 01.test.ts`
+ * `deno test 01-02.test.ts`
  */
 
 import { assertEquals } from "jsr:@std/assert";
-import { calculateZeroTurns } from "./01.ts";
+import { calculateZeroTurns } from "./01-02.ts";
 
 Deno.test("test", () => {
   const input = `
@@ -23,5 +23,5 @@ L82
  
   const result = calculateZeroTurns(input);
 
-  assertEquals(result, 3);
+  assertEquals(result, 6);
 });
